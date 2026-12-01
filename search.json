@@ -165,7 +165,7 @@
     "href": "episodes/04-structuring-datasets.html#set-up-r-environment",
     "title": "Structure an eDNA Dataset",
     "section": "Set up R environment",
-    "text": "Set up R environment\nTo set up your R environment, first load some dependencies and create the output directory:\nlibrary(dplyr)\nlibrary(readxl)\nlibrary(rmarkdown)\nlibrary(lubridate)\nlibrary(tidyr)\nlibrary(purrr)\nlibrary(leaflet)\n#if (!require(\"BiocManager\", quietly = TRUE))\n#  install.packages(\"BiocManager\")\n#BiocManager::install(\"Biostrings\")\nlibrary(Biostrings)\n#remotes::install_github(\"obis/obistools\")\nlibrary(obistools)\n#remotes::install_github(\"pieterprovoost/r-dwca-writer\")\nlibrary(dwcawriter)\n\n# limit number of rows in notebook output\noptions(repr.matrix.max.rows = 10, repr.matrix.max.cols = 20)\nYou may need to install some packages. The commented lines provide code to help you install certain packages."
+    "text": "Set up R environment\nTo set up your R environment, first load some dependencies and create the output directory:\nlibrary(dplyr)\nlibrary(readxl)\nlibrary(rmarkdown)\nlibrary(lubridate)\nlibrary(tidyr)\nlibrary(purrr)\nlibrary(leaflet)\n#if (!require(\"BiocManager\", quietly = TRUE))\n#  install.packages(\"BiocManager\")\n#BiocManager::install(\"Biostrings\")\nlibrary(Biostrings)\n#remotes::install_github(\"iobis/obistools\")\nlibrary(obistools)\n#remotes::install_github(\"pieterprovoost/r-dwca-writer\")\nlibrary(dwcawriter)\n\n# limit number of rows in notebook output\noptions(repr.matrix.max.rows = 10, repr.matrix.max.cols = 20)\nYou may need to install some packages. The commented lines provide code to help you install certain packages."
   },
   {
     "objectID": "episodes/04-structuring-datasets.html#read-the-dataset",
@@ -494,7 +494,7 @@
     "href": "index.html#acknowledgements",
     "title": "eDNA Data Management Course",
     "section": "Acknowledgements",
-    "text": "Acknowledgements\nThis course was developed as part of the Ocean Biodiversity Information System (OBIS) training programme.\nLesson design follows the pedagogical framework of The Carpentries, whose Curriculum Development Handbook informed the structure of these materials. Content is original and independent; this is not an official Carpentries lesson.\nMaintained by OBIS. Licensed CC BY 4.0.\n\nThis lesson was last rendered on 2026-07-23."
+    "text": "Acknowledgements\nThis course was developed as part of the Ocean Biodiversity Information System (OBIS) training programme.\nLesson design follows the pedagogical framework of The Carpentries, whose Curriculum Development Handbook informed the structure of these materials. Content is original and independent; this is not an official Carpentries lesson.\nMaintained by OBIS. Licensed CC BY 4.0.\n\nThis lesson was last rendered on 2026-12-01."
   },
   {
     "objectID": "setup.es.html",
